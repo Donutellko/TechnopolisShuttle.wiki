@@ -10,13 +10,13 @@ Android version by [Donat Shergalis](https://github.com/Donutellko) and [Igor Va
 
 ***
 
-To download the latest version, follow this link:
-### Version 1.0 (14.07.2017): [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc)
+## To download the latest version, follow this link:
+Version 1.0 (14.07.2017): [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc)
 
 ***
 
 ## Previous versions: 
-#### Not available
+Not available (will be soon on [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc))
 
 ***
 
