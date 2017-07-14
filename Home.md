@@ -1,13 +1,28 @@
 # TechnopolisShuttle App
 
-This app provides schedule for buses from Moskovskaya underground station (SPb, Russia) to Technopolis business center (technopolis.fi: [eng](http://www.technopolis.fi/russia/en/available-office-spaces/st-petersburg/pulkovo/), [rus](http://www.technopolis.fi/russia/en/available-office-spaces/st-petersburg/pulkovo/)).
+This app provides schedule for buses from Moskovskaya underground station (SPb, Russia) to Technopolis business center (technopolis.fi: [eng](http://www.technopolis.fi/russia/en/available-office-spaces/st-petersburg/pulkovo/), [rus](http://www.technopolis.fi/russia/available-office-spaces/st-petersburg/pulkovo/)).
 
 This app has been made during the summer practice in [Return On Intelligence](http://www.returnonintelligence.com).
-Android version by [Donat Shergalis](https://github.com/Donutellko) and [Igor Vakhonin](https://github.com/vakhonin)
+
+Android version by [Donat Shergalis](https://github.com/Donutellko) and [Igor Vakhonin](https://github.com/vakhonin).
+
 [Web version](_john_cena) repository is [here](https://github.com/Triador/technobus).
 
-To download the latest version, follow this link:
-### Version 1.0 (14.07.2017): [Yandex.Disk]()
+***
 
-Previous versions: 
+To download the latest version, follow this link:
+### Version 1.0 (14.07.2017): [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc)
+
+***
+
+## Previous versions: 
 #### Not available
+
+***
+
+## This app has been successfully tested on:
+- Meizu M2 Mini (5.1)
+- Meizu M2 Note (5.1)
+- Samsung Tab A 8.0 (6.0.1)
+- Samsung Galaxy S3 Mini (???)
+- HTC Desire ??? (4.0.3)##
