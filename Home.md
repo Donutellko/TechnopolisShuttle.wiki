@@ -19,7 +19,7 @@ Version 1.1 (14.07.2017): [Yandex.Disk](https://yadi.sk/d/G3-GfPk53L6L2n)
 All files are available on [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc)
 
 * 16.07.2017 [v1.1](https://yadi.sk/d/G3-GfPk53L6L2n). Quickfix of settings saving in v1.0. Video overview is available [here](https://yadi.sk/i/jaNa9PkY3L6L73).
-* 15.07.2017 [v1.0](https://yadi.sk/d/Vp3ax5pz3L6L5V) .Release.
+* 15.07.2017 [v1.0](https://yadi.sk/d/Vp3ax5pz3L6L5V). Release.
 
 ***
 
