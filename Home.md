@@ -11,15 +11,16 @@ Android version by [Donat Shergalis](https://github.com/Donutellko) and [Igor Va
 ***
 
 ## To download the latest version, follow this link:
-Version 1.1 (14.07.2017): [Yandex.Disk](https://yadi.sk/d/G3-GfPk53L6L2n)
+Version 1.3 (20.07.2017): [Yandex.Disk](https://yadi.sk/d/OQzx1kUh3LFM25)
 
 ***
 
 ## Previous versions:
 All files are available on [Yandex.Disk](https://yadi.sk/d/8-0QcXrf3L58vc)
 
+* 20.07.2017 [v1.3](https://yadi.sk/d/OQzx1kUh3LFM25). Widgets, fixes, release-ready. See [overview](https://yadi.sk/i/81l4bQVz3LFLxD)
 * 16.07.2017 [v1.1](https://yadi.sk/d/G3-GfPk53L6L2n). Quickfix of settings saving in v1.0. Video overview is available [here](https://yadi.sk/i/jaNa9PkY3L6L73).
-* 15.07.2017 [v1.0](https://yadi.sk/d/Vp3ax5pz3L6L5V). Release.
+* 15.07.2017 [v1.0](https://yadi.sk/d/Vp3ax5pz3L6L5V). Release. See [overview](https://yadi.sk/i/jaNa9PkY3L6L73)
 
 ***
 
