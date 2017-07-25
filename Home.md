@@ -6,7 +6,7 @@ This app has been made during the summer practice in [Return On Intelligence](ht
 
 Android version by [Donat Shergalis](https://github.com/Donutellko) and [Igor Vakhonin](https://github.com/vakhonin).
 
-[Web version](http://188.134.12.107:8081) repository is [here](https://github.com/Triador/technobus).
+[Web version](http://roi.dtdns.net/index.html) repository is [here](https://github.com/Triador/technobus).
 
 ***
 
